@@ -4,18 +4,20 @@ import { SecHead } from "../components/Common";
 type Item = { y: string; tag: string; style: "archive" | "broad" | "wire" | "tab" | "press" | "forum"; src: string; h: string; b: string };
 
 const ITEMS: Item[] = [
-  { y: "1890s", tag: "history", style: "archive", src: "Dorofeev Institute · reading room", h: "Case notes, Moscow: 'luminous phenomena in patients'", b: "Faint light about the shoulders during episodes. Flowers, one might say, but made of light. These are not hysterics; they are not ill. I have opened a house for them." },
-  { y: "1930s", tag: "history", style: "archive", src: "Dorofeev Institute · reading room", h: "Clinic closed by order. Director detained.", b: "The building changed hands. The director's fate is not recorded, or not recorded where we can read it. For sixty years the house was half-empty." },
-  { y: "1985", tag: "history", style: "broad", src: "The Northern Maine Ledger", h: "Billionaire to build university in pine country", b: "Reclusive financier Adam Thompson has bought the lakeshore outside Mills Crossing. The institution, to be called SACRAMENT, will 'serve gifted young people'. Asked what that means, his office declined to say." },
-  { y: "1995", tag: "history", style: "press", src: "SACRAMENT Press Office", h: "Moscow's Dorofeev Institute reopens", b: "Restored with a gift from Adam Thompson, the historic clinic becomes a partner institution of SACRAMENT University, with its own administration and its own culture." },
-  { y: "2005", tag: "science", style: "wire", src: "Campus security log · Maine", h: "Incident: resonance, Dorm East", b: "Two students, shared emotion, physical proximity. One no longer perceived by staff. Polaroids retained. Counselling offered to all witnesses. Log sealed." },
-  { y: "2010", tag: "pop", style: "tab", src: "bloomwatch.tv", h: "WATCH: He bloomed on the 6 train. Look what happens NEXT", b: "A woman watched it happen, and what she did next shocked even the producers. 9 million views and counting. Experts disagree, so we asked an expert who agrees with us." },
-  { y: "2011", tag: "faith", style: "forum", src: "Mother Root prayer wall", h: "re: anyone sheltering a seventeen-year-old?", b: "We have a room, a warm kettle, and no forms. Come to the green door. If you are followed, do not come to the green door." },
-  { y: "2012", tag: "science", style: "broad", src: "The Metropolitan Ledger", h: "Blockers enter trials; clinicians call it quiet breakthrough", b: "A Basel formulation that dampens limbic over-reaction is now prescribed on a strictly voluntary basis. Open Root's therapists remain unconvinced. 'We are not against medicine,' one told us. 'We are against being told it's the only door.'" },
+  { y: "1880s", tag: "history", style: "archive", src: "Notebook of Mme Vernière · folio 12", h: "To the editor of the botanical review: the dictionaries disagree", b: "I have now two hundred drawings and one hundred letters, and I must ask: when the same flower speaks two languages across one border, which one does the soul speak? I no longer believe the dictionary is universal. I believe it is French, or English, or wrong." },
+  { y: "2012", tag: "law", style: "press", src: "Dean of Students · annual report", h: "Twelve 'stress-related episodes' on campus: protocol followed, dean insists", b: "Associate Dean Jonathan Marlowe files the year in incidents: four classrooms cleared, two dorm floors evacuated, nobody hurt. 'The protocol is three steps and a quiet office,' he writes. 'What we cannot regulate is the ten seconds before it.' The word floriation appears nowhere in the report." },
+  { y: "2010", tag: "pop", style: "tab", src: "www.floriationwatch.tv", h: "WATCH: He floriated on the 6 train. Look what happens NEXT", b: "A woman watched it happen, and what she did next shocked even the producers. 9 million views and counting. Experts disagree, so we asked an expert who agrees with us." },
+  { y: "2011", tag: "faith", style: "forum", src: "Mother Stem prayer wall", h: "re: anyone sheltering a seventeen-year-old?", b: "We have a room, a warm kettle, and no forms. Come to the green door. If you are followed, do not come to the green door." },
+  { y: "2012", tag: "science", style: "broad", src: "The Metropolitan Ledger", h: "Blockers enter trials; clinicians call it a measured breakthrough", b: "A Basel formulation that dampens limbic over-reaction is now prescribed on a strictly voluntary basis — to ‘gifted persons’, as the intake paperwork now reads. Open Root's therapists remain unconvinced. 'We are not against medicine,' one told us. 'We are against being told it's the only door.'" },
   { y: "2012", tag: "law", style: "press", src: "Hyacinth League", h: "Statement on workplace dismissals", b: "No statute either way. Employers who dismiss on suspicion will meet us in court. We will win slowly, one binder at a time." },
   { y: "2012", tag: "law", style: "wire", src: "BNBC docket", h: "Draft occupational rule opens for public comment", b: "Proposed limits on gifted persons in courts, police and government service. Rev. 3 superseded; see pencil edits. Comment period open." },
-  { y: "2012", tag: "pop", style: "tab", src: "petalsandcurls.com", h: "IS YOUR BOSS A LAUREL? 5 signs you can't unsee", b: "Does he arrive early, win quietly, and never share credit? Congratulations: maybe nothing. But also maybe a Laurel." },
-  { y: "2012", tag: "faith", style: "broad", src: "Mills Crossing Courier", h: "Notices: lake road closed Saturday for the students' regatta", b: "Residents are reminded that students are welcome in local shops. Residents are also reminded that they need not wonder about anything else." },
+  { y: "2012", tag: "pop", style: "tab", src: "petalsandcurls.com", h: "IS YOUR BOSS A LAUREL? 5 signs you can't unsee", b: "Does he arrive early, win effortlessly, and never share credit? Congratulations: maybe nothing. But also maybe a Laurel." },
+  { y: "2012", tag: "pop", style: "tab", src: "petalsandcurls.com", h: "WHY YOU SHOULD NEVER DATE A THISTLE (11 pages)", b: "Page 4 will surprise you. Page 7 is a diagram. Page 9 is eleven pages in one. His ex 'does not recognise herself in the description'." },
+  { y: "2012", tag: "pop", style: "tab", src: "party report · the underground", h: "Petal transfer tattoos are the season's must-have lie", b: "Six dollars buys twelve glowing collarbones. Door staff at three clubs report a new question at the rope: real, or PETAL•ON? Nobody has a test. Everybody has an opinion." },
+  { y: "2012", tag: "law", style: "broad", src: "The Metropolitan Ledger", h: "Insurers add a new line to every quote: 'undisclosed neuro-active condition'", b: "Three major carriers confirm the new rate factor for household and life policies. Actuaries call it routine hygiene. A claims adjuster we reached at dinner said the quiet part: 'We don't need to prove anything. We just need the form to exist.'"},
+  { y: "2012", tag: "pop", style: "forum", src: "qnet · night rides board", h: "thread: the duet at the old boiler room", b: "she sang the song about the funeral and half the room was crying and NOT ONE person left wrecked. the dj does something. i don't know what. i slept fine after. 41 replies." },
+  { y: "2012", tag: "science", style: "press", src: "Clinical blog · anonymous", h: "On 'emotional sobriety zones': a kitchen confession", b: "We hang the sign by the door. In the kitchen, the salad station is staffed by an unmedicated Iris who 'improves digestion and mood'. The prix fixe is $180. The sign is free." },
+  { y: "2012", tag: "faith", style: "tab", src: "evening broadcast transcript", h: "PREACHER: 'cleanse the nation of the floral contagion' — after the break: 'your love should be real, not chemical'", b: "Minute 12: foam, thunder, damnation. Minute 13: a meadow, a golden retriever, and Asklepios-Lite. The ratings were excellent." },
 ];
 
 const CLS: Record<Item["style"], string> = {
@@ -33,7 +35,7 @@ export default function Wire() {
   const tags = ["history", "science", "law", "faith", "pop"];
   const list = ITEMS.filter((i) => !tag || i.tag === tag);
   return (
-    <div className="px-4 pb-10 md:px-6">
+    <div className="px-4 md:px-6">
       <section className="mx-auto max-w-[1400px] pt-14">
         <SecHead eyebrow="the wire" title="History," em="as it was printed.">Clippings from a dozen outlets, each in its own voice. The same era, read through very different windows.</SecHead>
         <div className="mb-8 flex flex-wrap gap-2">
@@ -53,6 +55,8 @@ export default function Wire() {
           ))}
         </div>
       </section>
+
+
     </div>
   );
 }
